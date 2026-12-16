@@ -1,5 +1,5 @@
 // Birthday moment: 19 December 2026 at 00:00 in India (UTC+05:30).
-const birthdayMoment = new Date("2026-12-19T00:00:00+05:30");
+const birthdayMoment = new Date("2026-12-09T00:00:00+05:30");
 const telegramFunctionUrl = "/.netlify/functions/send-message";
 
 const locked = document.getElementById("locked");
